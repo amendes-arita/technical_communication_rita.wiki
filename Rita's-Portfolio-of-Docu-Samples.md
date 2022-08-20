@@ -13,3 +13,8 @@
 
 [amendes.arita@gmail.com](mailto:amendes.arita@gmail.com)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=_f7HOH1igAg">
+         <img src="https://img.youtube.com/vi/_f7HOH1igAg/0.jpg" style="width:100%;">
+      </a>
+</div>
